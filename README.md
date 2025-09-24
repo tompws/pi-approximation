@@ -10,13 +10,13 @@ La proportion permet d’estimer π.
 
 1. On génère `N` points aléatoires dans le carré de côté 2, centré en (1,1).  
 2. On vérifie combien tombent à l’intérieur du cercle unité :  
-   \[
-   (x - 1)^2 + (y - 1)^2 \leq 1
-   \]  
-3. La proportion de points dans le cercle donne une estimation de π :  
-   \[
-   \pi \approx \frac{\text{Points dans le cercle}}{\text{Points totaux}} \times 4
-   \]
+  
+   (x - 1)^2 + (y - 1)^2 <= 1
+
+3. La proportion de points dans le cercle donne une estimation de π : 
+
+   π ≈ (Points dans le cercle / Points totaux) × 4
+ 
 
 ---
 
