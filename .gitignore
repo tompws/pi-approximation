@@ -1,0 +1,15 @@
+# Ignorer les fichiers compilés Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorer les environnements virtuels
+venv/
+.env/
+
+# Ignorer les fichiers Jupyter Notebook temporaires
+.ipynb_checkpoints/
+
+# Ignorer les fichiers système Mac
+.DS_Store
